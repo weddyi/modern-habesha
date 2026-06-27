@@ -1,0 +1,21 @@
+{
+  "name": "Modern Habesha",
+  "short_name": "Habesha",
+  "description": "Ethiopian diaspora culture store",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a0a00",
+  "theme_color": "#078930",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
